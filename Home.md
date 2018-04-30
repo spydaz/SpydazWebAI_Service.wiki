@@ -33,6 +33,6 @@ As simple as it can get
 
 **-1 + 0.5 = 0.5 = Sad**
 
-**1 + -0.3 = Suprise**
+**1 + -0.3 = 0.6 Joy**
 
 
