@@ -18,10 +18,15 @@ As positive values can be added to negative values; If negative emotions have ne
 As simple as it can get 
 
 **Angry = -1**
+
 **sad**
+
 **Neutral = 0**
+
 **suprise**
+
 **joy**
+
 **Happy = +1**
 
 **Current Emotion + New Emotion = New Current Emotion**
