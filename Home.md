@@ -30,7 +30,9 @@ As simple as it can get
 **Happy = +1**
 
 **Current Emotion + New Emotion = New Current Emotion**
+
 **-1 + 0.5 = 0.5 = Sad**
-**1 + -0.5 = joy**
+
+**1 + -0.3 = Suprise**
 
 
