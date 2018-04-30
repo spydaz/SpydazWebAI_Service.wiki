@@ -1,5 +1,7 @@
 **Welcome to the SpydazWebAI_Service wiki!**
 
+# **THE EMOTION ENGINE**
+
 This is a windows service with a Wrapper to control the service. Custom-Commands can be sent to the service for it to execute;
 The Service returns information via TCP/UDP. <<<< Currently UDP but Perhaps TCP will Function better as Microsoft Sockets seems to be becoming phased out.
 This service is very basic and yet designed to hold the Artificial intelligence STATE (emotions) .... 
